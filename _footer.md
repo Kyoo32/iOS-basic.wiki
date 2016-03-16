@@ -1,1 +1,1 @@
-materials from 김정 교수님 
+materials of lecture from 김정 교수님 
