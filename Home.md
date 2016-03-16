@@ -9,4 +9,3 @@ Summary of [iOS essential book](http://book.daum.net/detail/book.do?bookid=KOR97
 
 table of contents|
 ----|
-[[chapter8 : object-c OOP]] |
