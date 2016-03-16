@@ -12,22 +12,51 @@ c + object-oriented<br />
     - array
         - linked-list처럼 구현되어 있음
         - 순서
-    - dictionary
-        - general 가능. 기본은 id타입
-    - set
-        - 중복여부, 포함여부 확인
-    - string
-        - compare, search, convert Encodings
-        - @“~” : static
-    -NSData
-        - binary data
-        - contains null.
-        - File = url = directory : diff in just prefix.
+        - (new)
+```objectc
+NSArray *car;
+car = @[@"Chevy", @"BMW", @"Toyota"];
+NSString *firstCar = car[0];
+car[1] = @"Volvo"; //IMMUTALBE
+//if want immutable, use below
+NSMutableArray *carM =  [@[@"Chevy", @"BMW", @"Toyota"]] mutableCopy];
+```
+<br />
+- dictionary
+    - general 가능. 기본은 id타입
+    - (new)
+```objectc
+NSDictionary *bookListing = {key1 : object1, key2 : object2, key3 : object3 };
+bookObject = bookListing[key1];
+bookListing[key2] = newBookObject; 
+//automatically mutable.
+```
+- set
+    - 중복여부, 포함여부 확인
+- string
+    - compare, search, convert Encodings
+    - @“~” : static
+-NSData
+    - binary data
+    - contains null.
+    - File = url = directory : diff in just prefix.
 #### NSNumber, NSValue , sort of NSint, NSNull
 - NSValue is a wrapper class, structure of object
 - NSInt is compatible with the platform but int is not.
 - NSNumber can be called like '@10'
+    - (new)all type can be a NSNumber literal
+```objectc
+NSNumber *number;
+
+number = @"A";//Character
+number = @YES;//Boolean
+number = @4321ul;//Unsigned Long
+number = @1254.23;//float
+number = @123;//Integer
+number = @123.432;//Double
+```
 - NSNull is needed to make an empty instance.
+
 #### Struct
 - C type
 - doesn’t use a pointer
