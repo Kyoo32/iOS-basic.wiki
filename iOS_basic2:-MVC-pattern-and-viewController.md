@@ -21,6 +21,25 @@
     - viewDidLoad - called just once
     - others - can be called several times
     - segue : push or pop(in nav), present and dismiss(in modal)
+
+##### view controller 사이에서 데이터 전달하는 방법
+1.IBAction 이용
+```objectc
+- (IBAction)randomButtonTouched:(id)sender {
+    DetailViewController *detailVC = [self.storyboard instantiateViewControllerWithIdentifier:@"DetailViewController"];
+    //dictionary 전달
+    [self.navigationController pushViewController:detailVC animated:YES];
+}
+```
+2.segue 사용
+```objectc
+- (void)prepareForSegue:(UIStoryboardSegue *)segue sender:(id)sender {
+    if ([segue.identifier isEqualToString:@"detailSegue"]) {
+        DetailViewController *detailVC = (DetailViewController*)segue.destinationViewController;
+        //dictionary 전달
+    }
+}
+```
 #### utility
     - uiview -> controller/not : element / view(allows event/ not, so use gesture)
     - if want customise, use viewController rather than nav, table, collection vc...
