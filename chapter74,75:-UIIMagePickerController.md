@@ -38,3 +38,18 @@ imagePicker.allowsEditing =YES;
 
 #### 사용자가 새로운 미디어 생성시 
 애플리케이션은 전달받은 미디어를 라이브러리에 저장해야 한다.
+```objectc
+//for photos
+UIImageWriteToSavedPhotosAlbum(image, self, @selector(image:finishedSavingWithError:contextInfo:), nil);
+
+//for video
+if(UIVideoAtPathIsCompatibleWithSavedPhotosAlbum(videoPath){
+UISaveVideoAtPathToSavedPhotosAlbum(videoPath, self, @selector(video:finishedSavingWithError:contextInfo:), nil);
+
+//after saving regardless of success
+-(void)image:(UIImage*)image finishedSavingWithError:(NSError*) error contextInfo:(void*)contextInfo{
+if(error){
+UIAlertView *alert = [[UIAlertView alloc] initWithTitle : @"Save failed" message : @"Failed to save image/video" delegate : nil cancelButtonTitle : @"Ok" otherButtonTitles: nil];
+[alert show];
+}
+```
