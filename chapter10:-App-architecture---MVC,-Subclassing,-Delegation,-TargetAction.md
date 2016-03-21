@@ -6,7 +6,7 @@
     - Controller : manage LOGIC
 
 #### TargetAction
-how Controller interacts with View
+**how Controller interacts with View**
 - IBAction :  when events happen in view, view object invokes controller object method.
 - IBOutlet : controller object controls view object's properties.
 
