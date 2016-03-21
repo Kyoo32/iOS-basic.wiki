@@ -20,7 +20,7 @@ imagePicker.allowsEditing =YES;
 #### mediaType 
 - 애플리케이션에서 처리할 미디어형태
 - 사진/동영상
-- kUTTypeImage, kUTTypeMovie in <MobileCoreServices/MobileCoreServices.h>
+- kUTTypeImage, kUTTypeMovie in MobileCoreServices/MobileCoreServices.h
 
 #### delegate in this controller
 - 사용자가 사진을 찍거나, 동영상을 촬영하거나, 라이브러리를 선택하는 이벤트를 발생시켰을 때, 이를 애플리게이션에 알리고 reaction해야 한다. 
