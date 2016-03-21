@@ -4,6 +4,7 @@ table of contents|
 ----|
 [[iOS_basic1: Introduction to Xcode and ObjectC]] |
 [[iOS_basic2: MVC pattern and viewController]] |
+[[iOS_basic3: view with graphics]]|
 
 Summary of [iOS essential book](http://book.daum.net/detail/book.do?bookid=KOR9788994506920)
 
