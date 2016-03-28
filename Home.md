@@ -14,3 +14,4 @@ table of contents|
 [[chapter74,75: UIIMagePickerController]]|
 [[chapter51: Core Graphics]]|
 [[chapter38: Archiving]]|
+[[chapter39,49: sqlite]]|
