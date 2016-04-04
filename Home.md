@@ -6,6 +6,7 @@ table of contents|
 [[iOS_basic2: MVC pattern and viewController]] |
 [[iOS_basic3: view with graphics]]|
 [[iOS_basic4: object and Memory management]]|
+[[iOS_basic5: Dynamic Behaviour]]|
 
 Summary of [iOS essential book](http://book.daum.net/detail/book.do?bookid=KOR9788994506920)
 
