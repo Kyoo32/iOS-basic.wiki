@@ -26,8 +26,6 @@ Data-saving |
 * app life cycle은 간단히 말해, 실행 -> 메인루프 + 이벤트들 -> 종료 이다.
 * cycle에 맞게 app delegate protocol을 구현하면 된다.
     - ex) application:didfinishLaunchingWihtOptions
-    - ![screen shot 2016-04-06 at 20 25 27](https://cloud.githubusercontent.com/assets/7741862/14315211/d9e592d4-fc36-11e5-9d6f-1a3d17ef2b32.png)
-
 
 #### Mode and State
 *![screen shot 2016-04-06 at 20 25 11](https://cloud.githubusercontent.com/assets/7741862/14315210/d9e3146e-fc36-11e5-8b88-8af09ea2185a.png)
@@ -48,7 +46,9 @@ Data-saving |
     - voip, music, navigation앱 등
     - alarm류 앱은 mute music와 같이 구현
 * 상태에 맞게 앱 델리게이트를 구현해야 한다.
-    - ex)applicationWillResignActive:, applicationDidEnterBackground:, applicationWiilTerminate:
+    - ex)applicationWillResignActive:, applicationDidEnterBackground:, applicationWiilTerminate: 
+    - ![screen shot 2016-04-06 at 20 25 27](https://cloud.githubusercontent.com/assets/7741862/14315211/d9e592d4-fc36-11e5-9d6f-1a3d17ef2b32.png)
+
 
 #### Data-saving
 * 앱의 성격과 상태에 맞게 데이터를 저장해야 한다.
