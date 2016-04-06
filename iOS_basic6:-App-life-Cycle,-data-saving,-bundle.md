@@ -26,6 +26,8 @@ Data-saving |
 * app life cycle은 간단히 말해, 실행 -> 메인루프 + 이벤트들 -> 종료 이다.
 * cycle에 맞게 app delegate protocol을 구현하면 된다.
     - ex) application:didfinishLaunchingWihtOptions
+    - ![screen shot 2016-04-06 at 20 25 27](https://cloud.githubusercontent.com/assets/7741862/14315211/d9e592d4-fc36-11e5-9d6f-1a3d17ef2b32.png)
+
 
 #### Mode and State
 *![screen shot 2016-04-06 at 20 25 11](https://cloud.githubusercontent.com/assets/7741862/14315210/d9e3146e-fc36-11e5-8b88-8af09ea2185a.png)
