@@ -28,6 +28,7 @@
 - 델리게이트의 구현목록이 프로토콜이다.
 - 프로토콜은 연관 있는 프로퍼티와 메소드를 하나의 클래스에 묶어놓은 것으로, 모든 클래스가 사용할 수 있다.
 - 프로토콜은 수평적 관계를 가지는 클래스를 만들어내는 것이다.
+- 델리게이션은 내부적으로 notification을 사용한다.
 - ![screen shot 2016-04-04 at 21 21 00](https://cloud.githubusercontent.com/assets/7741862/14247731/294f6ec2-faab-11e5-8f03-a988729b45e7.png) 출처 : 
 http://rypress.com/tutorials/objective-c/protocols
 ```objectc
