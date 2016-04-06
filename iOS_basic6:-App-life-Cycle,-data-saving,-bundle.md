@@ -49,3 +49,15 @@ Bundle |
 * 상태에 맞게 앱 델리게이트를 구현해야 한다.
     - ex)applicationWillResignActive:, applicationDidEnterBackground:, applicationWiilTerminate:
 
+#### Data-saving
+* 앱의 성격과 상태에 맞게 데이터를 저장해야 한다.
+* iOS에서 데이터를 저장하는 방법으로 아래항목을 포함한 여러 방법이 있다.
+    - property list(plist)
+    - server/cloud
+    - archives
+    - sqlite
+    - custom file
+    - coreData
+    - Realm
+
+
