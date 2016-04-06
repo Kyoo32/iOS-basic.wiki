@@ -5,7 +5,6 @@ Base App delegate with MVC |
 Application life cycle|
 Mode and State |
 Data-saving |
-Bundle |
 
 #### Base App delegate with MVC
 * ![screen shot 2016-04-06 at 20 24 51](https://cloud.githubusercontent.com/assets/7741862/14315208/d9a74452-fc36-11e5-83cf-fc1a96fe07bc.png)
