@@ -29,6 +29,18 @@ essential book7 기준 버전의 iOS SDK는 iCloud Document Storage와 iCloud Ke
         - saveToURL: 새로운 데이터를 저장할 때 쓰이는데, contentsForType:error를 자동으로 호출한다.
     - loadFromContents:ofType:error: : 데이터가 읽힐 때 UIDocument 서브클래스에 의해 호출된다. 읽혀진 내용을 애플리케이션 데이터 모델에 로드한다.
 
+##### iCloud사용 가이드라인
+* 애플리케이션은 iCloud의 적절한 entitlement file을 가지고 있고, 저장소가 활성화된 프로비저닝 프로파일과 연결돼 있어야 한다.
+* iCloud 과거 문서를 사용할 때, 절대경로로 탐색하지 않고, 문서이름 검색결과를 사용해야 한다.
+* iCloud는 Document 하위에 저장한다.
+* 필요 요소
+    - NSURL : iCloud 주소 저장
+    - NSMetadataQuery : 문서 검색
+        - 매서드 안에 선언할 경우, 검색 전에 release될 수 있으니 주의
+        - 옵저버패턴을 활용해, 검색 완료를 알려준다
+* 시뮬레이터에서
+    - 설정 > iCloud on > document&data on
+    - iCloud 계정 입력
 
 
 
