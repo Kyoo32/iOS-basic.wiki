@@ -18,7 +18,7 @@ essential book7 기준 버전의 iOS SDK는 iCloud Document Storage와 iCloud Ke
 * iCloud 사용하기 위해
      - project -> Capabilities -> iCloud on -> provisioning profile 설정
      - 완료되면, .entitlement파일이 생성되며, 이 파일은 컴파일 시 포함되어야 한다.
-     - 실제 기기 디스크에서는 /private/var/mobile/Library/Moblie Documents/<ubiquity container id>/ 하위에 파일이 생성된다.
+     - 실제 기기 디스크에서는 /private/var/mobile/Library/Moblie Documents/ubiquity container id/ 하위에 파일이 생성된다.
 
 ##### UIDocument Class
 * UIDocument Class는 문서와 내용을 쉽게 생성하고 관리하기 위한 방법을 제공한다.
