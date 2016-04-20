@@ -1,5 +1,8 @@
 Summary of iOS-basic lecture
 
+in mind :)
+![screen shot 2016-04-20 at 16 49 19](https://cloud.githubusercontent.com/assets/7741862/14667429/38994ee0-071a-11e6-881b-8575e010eeeb.png)
+
 table of contents|
 ----|
 [[iOS_basic1: Introduction to Xcode and ObjectC]] |
@@ -8,6 +11,7 @@ table of contents|
 [[iOS_basic4: object and Memory management]]|
 [[iOS_basic5: Dynamic Typing]]|
 [[iOS_basic6: App life Cycle, data-saving]]|
+[[iOS_basic7: NetworkingProgramming]]|
 
 Summary of [iOS essential book](http://book.daum.net/detail/book.do?bookid=KOR9788994506920)
 
