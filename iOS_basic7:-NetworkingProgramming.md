@@ -44,6 +44,22 @@ iOS는 크게 4가지 종류의 네크워크 프로그래밍 API를 제공한다
     - 코코아 애플리케이션에 적합하다
     - protocols : bonjour/tcp/tls/ftp(get only)/http/https
 
+#### NSURLConnection
+![screen shot 2016-04-20 at 17 01 55](https://cloud.githubusercontent.com/assets/7741862/14668369/e86d0ede-071e-11e6-9192-81a61721def4.png) <br />
+![screen shot 2016-04-20 at 17 41 18](https://cloud.githubusercontent.com/assets/7741862/14668419/26941694-071f-11e6-9258-5baaefbb10f2.png) <br />
+![screen shot 2016-04-20 at 17 41 27](https://cloud.githubusercontent.com/assets/7741862/14668428/2a9cc704-071f-11e6-9c1b-77c92c5a10db.png)
 
+* Timeout
+상황에 따라 적절한 커넥션 유지 시간을 정해야 한다.
+
+* NSURLSession<br />
+connection 객체는 deprecated이다. session객체로 대체할 수 있다. 하위호환성을 위해, 두개의 객체 사용을 권장한다.
+* (참고)url
+    - protocol://(id,password@)host/subhost/queryparam
+    - scheme:// [more](http://help.contrast.co/hc/en-us/articles/200865293-URL-Scheme-Intro-for-App-Developers)
+
+#### CFSocketStream
+![screen shot 2016-04-20 at 17 02 09](https://cloud.githubusercontent.com/assets/7741862/14668372/e9f82158-071e-11e6-9849-db85ffc1fd7b.png) <br />
+![screen shot 2016-04-20 at 17 46 41](https://cloud.githubusercontent.com/assets/7741862/14668572/00eccb92-0720-11e6-883a-cca402b3d33d.png)
 
 
