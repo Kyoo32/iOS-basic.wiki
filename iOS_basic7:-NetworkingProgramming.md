@@ -18,4 +18,11 @@ CFSocketStream |
 네트워크 환경에 대한 정보들이 담겨있다. 네트워크 프로그래밍을 해야한다면, reachability를 활용하여 각 상황을 판단한 후,연결을 맺고 끊어야한다.
     * 연결 맺을 때<br />![screen shot 2016-04-20 at 17 20 52](https://cloud.githubusercontent.com/assets/7741862/14667895/7c5a208a-071c-11e6-9777-01e0327a346d.png)
     * 연결 끊을 때<br />![screen shot 2016-04-20 at 17 20 57](https://cloud.githubusercontent.com/assets/7741862/14667896/7e5446ea-071c-11e6-9b85-a290f4c1db0d.png)
+* 기본적인 네트워크 이슈는 아래와 같다.<br />
+![screen shot 2016-04-20 at 17 00 03](https://cloud.githubusercontent.com/assets/7741862/14668040/27a290bc-071d-11e6-832c-e17bc7ae49ce.png)
+
+#### iOS network layer
+iOS는 크게 4가지 네크워크 프로그래밍 API 
+
+
 
