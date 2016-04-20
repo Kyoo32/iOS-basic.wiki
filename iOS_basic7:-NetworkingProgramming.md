@@ -22,7 +22,28 @@ CFSocketStream |
 ![screen shot 2016-04-20 at 17 00 03](https://cloud.githubusercontent.com/assets/7741862/14668040/27a290bc-071d-11e6-832c-e17bc7ae49ce.png)
 
 #### iOS network layer
-iOS는 크게 4가지 네크워크 프로그래밍 API 
+iOS는 크게 4가지 종류의 네크워크 프로그래밍 API를 제공한다.<br />
+![screen shot 2016-04-20 at 16 59 53](https://cloud.githubusercontent.com/assets/7741862/14668124/86b63504-071d-11e6-97ba-b6cbc613079a.png)
+
+* Darwin
+    - 오픈소스 프로젝트의 일환이다.
+    - 커널 레벨에서 돌아간다. 따라서 성능이 가장 좋을 수 있다. 또한 크로스 플랫폼을 지원한다.
+    - C API로 BSD socket, Bonjour를 사용한다.
+    - 단점
+        - WWAN Interface가 없음
+        - 싱글 스레드를 사용해, Run loop integration이 좋지 않다. 
+
+* CFNetwork
+    - C API
+    - WWAN interface 제공
+    - 멀티스레드를 지원해, Run loop integration 처리를 잘한다.
+    - protocols : bonjour/tcp/tls/ftp/http/https
+
+* Foundation
+    - object-c
+    - 코코아 애플리케이션에 적합하다
+    - protocols : bonjour/tcp/tls/ftp(get only)/http/https
+
 
 
 
