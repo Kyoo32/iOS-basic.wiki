@@ -49,6 +49,8 @@ Data-saving |
     - ex)applicationWillResignActive:, applicationDidEnterBackground:, applicationWiilTerminate: 
     - ![screen shot 2016-04-06 at 20 25 27](https://cloud.githubusercontent.com/assets/7741862/14315211/d9e592d4-fc36-11e5-9d6f-1a3d17ef2b32.png)
 
+##### the life-cycle example of master-detail with MVC
+![mvc](https://cloud.githubusercontent.com/assets/7741862/14667472/720da572-071a-11e6-9ad7-0583b0a19baf.png)
 
 #### Data-saving
 * 앱의 성격과 상태에 맞게 데이터를 저장해야 한다.
@@ -60,5 +62,4 @@ Data-saving |
     - custom file
     - coreData
     - Realm
-
 
