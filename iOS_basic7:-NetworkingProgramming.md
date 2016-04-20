@@ -59,6 +59,8 @@ connection 객체는 deprecated이다. session객체로 대체할 수 있다. �
     - scheme:// [more](http://help.contrast.co/hc/en-us/articles/200865293-URL-Scheme-Intro-for-App-Developers)
 
 #### CFSocketStream
+[CFSockStream reference](https://developer.apple.com/library/ios/documentation/CoreFoundation/Reference/CFStreamConstants/)<br />
+[stream programming reference](https://developer.apple.com/library/ios/documentation/Cocoa/Conceptual/Streams/Streams.html#//apple_ref/doc/uid/10000188-SW1)<br />
 ![screen shot 2016-04-20 at 17 02 09](https://cloud.githubusercontent.com/assets/7741862/14668372/e9f82158-071e-11e6-9849-db85ffc1fd7b.png) <br />
 ![screen shot 2016-04-20 at 17 46 41](https://cloud.githubusercontent.com/assets/7741862/14668572/00eccb92-0720-11e6-883a-cca402b3d33d.png)
 
