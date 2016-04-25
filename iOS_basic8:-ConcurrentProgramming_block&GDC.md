@@ -24,5 +24,8 @@ queue|
     - 어려움
        - 구현이 복잡해진다.
     - ios는 concurrent programming을 위해 block과 GDC를 제공한다.
+        - block, GDC stack
+            - 
+![screen shot 2016-04-25 at 15 31 41](https://cloud.githubusercontent.com/assets/7741862/14776741/57f43d76-0b03-11e6-9d70-3f4a7fb09953.png)
 
 
