@@ -60,3 +60,12 @@ queue|
         - ![screen shot 2016-04-25 at 16 57 57](https://cloud.githubusercontent.com/assets/7741862/14777259/ec0b2d46-0b06-11e6-8925-f7557408ab4e.png)
         - ![screen shot 2016-04-25 at 16 58 04](https://cloud.githubusercontent.com/assets/7741862/14777260/ee38efd6-0b06-11e6-8534-6f359ccd3245.png)
 
+#### Queue
+* type
+    - ![screen shot 2016-04-25 at 17 13 01](https://cloud.githubusercontent.com/assets/7741862/14777593/15e02110-0b09-11e6-83d7-8e508e6ea4ce.png)
+* serialization v.s. concurrency
+    - ![screen shot 2016-04-25 at 17 13 09](https://cloud.githubusercontent.com/assets/7741862/14777594/173e5036-0b09-11e6-873f-699bdc6c6fef.png)
+    - ![screen shot 2016-04-25 at 17 13 15](https://cloud.githubusercontent.com/assets/7741862/14777597/18b11048-0b09-11e6-9d52-254e1438022b.png)
+* API
+    - ![screen shot 2016-04-25 at 17 13 30](https://cloud.githubusercontent.com/assets/7741862/14777611/266b32a4-0b09-11e6-929a-9ac2299d16d2.png)
+    - ![screen shot 2016-04-25 at 17 13 23](https://cloud.githubusercontent.com/assets/7741862/14777604/2043beb4-0b09-11e6-8191-1c731e84e6c5.png)
