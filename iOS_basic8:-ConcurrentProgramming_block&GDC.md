@@ -15,4 +15,14 @@ queue|
         - ![screen shot 2016-04-25 at 15 29 51](https://cloud.githubusercontent.com/assets/7741862/14775659/b41e239e-0afb-11e6-8963-af0a3f2da9c5.png)
     - 후
        - ![screen shot 2016-04-25 at 15 31 20](https://cloud.githubusercontent.com/assets/7741862/14775663/b834a99e-0afb-11e6-827c-c90003b40bba.png)
+    - cpu발전 속도가 완만해 지면서, 코어갯수를 늘이는 방법도 한계에 이르렀다.
+    - 더 빠른 프로그램 처리를 위해, 프로그램을 쪼개어 작성하는 방법이 발전했다. : 스레드 -> 클로져/함수
+- ios concurrent programming
+    - 장점
+       - Ui를 메인스레드가 담당하고, 이 외는 다른 스레드가 처리하면서 반응성을 향상시킨다.
+       - 빠른 처리
+    - 어려움
+       - 구현이 복잡해진다.
+    - ios는 concurrent programming을 위해 block과 GDC를 제공한다.
+
 
