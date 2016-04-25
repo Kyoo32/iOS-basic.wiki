@@ -47,3 +47,15 @@ queue|
     - Lockless execution
         - 
 ![screen shot 2016-04-25 at 16 39 25](https://cloud.githubusercontent.com/assets/7741862/14776877/50ea8b88-0b04-11e6-875f-60a468bed4cb.png) 
+
+#### GCD
+- GCD는 애플이 제공하는 요소로, 블록단위의 작업을 처리한다. (스레드는 운영체제가 관리)
+    - ![screen shot 2016-04-25 at 16 55 45](https://cloud.githubusercontent.com/assets/7741862/14777228/c16fa2ba-0b06-11e6-88c7-e374a3ce9079.png)
+    - 장점
+        - ![screen shot 2016-04-25 at 16 55 30](https://cloud.githubusercontent.com/assets/7741862/14777230/c2d27402-0b06-11e6-9f9c-600f9a934786.png)
+    - 호환성
+        - ![screen shot 2016-04-25 at 16 55 25](https://cloud.githubusercontent.com/assets/7741862/14777232/c49a48be-0b06-11e6-8aee-cd1d58742a2c.png)
+    - 패턴
+        - ![screen shot 2016-04-25 at 16 57 57](https://cloud.githubusercontent.com/assets/7741862/14777259/ec0b2d46-0b06-11e6-8925-f7557408ab4e.png)
+        - ![screen shot 2016-04-25 at 16 58 04](https://cloud.githubusercontent.com/assets/7741862/14777260/ee38efd6-0b06-11e6-8534-6f359ccd3245.png)
+
