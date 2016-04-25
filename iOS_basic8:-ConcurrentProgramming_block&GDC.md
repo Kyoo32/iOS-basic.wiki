@@ -50,6 +50,7 @@ queue|
 
 #### GCD
 - GCD는 애플이 제공하는 요소로, 블록단위의 작업을 처리한다. (스레드는 운영체제가 관리)
+- GCD는 세가지 요소로 이루어진다. Queues, Event Source, Thread Pool
     - ![screen shot 2016-04-25 at 16 55 45](https://cloud.githubusercontent.com/assets/7741862/14777228/c16fa2ba-0b06-11e6-88c7-e374a3ce9079.png)
     - 장점
         - ![screen shot 2016-04-25 at 16 55 30](https://cloud.githubusercontent.com/assets/7741862/14777230/c2d27402-0b06-11e6-9f9c-600f9a934786.png)
