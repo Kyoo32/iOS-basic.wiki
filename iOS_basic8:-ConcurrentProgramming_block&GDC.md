@@ -30,7 +30,9 @@ queue|
 
 #### block
 - **block단위 스케줄링이 가능해진다.**
-- 함수와 같은 기능을 한다.
+- **object 이다.**
+- 기본적으로 순수함수이다. : value copy
+    - 변수 앞에 __block를 붙이면 reference참조
 - 스레드를 선택할 수 있다.
 - 큐에 순서대로 들어간다.
 - 문법 : lambda expression
