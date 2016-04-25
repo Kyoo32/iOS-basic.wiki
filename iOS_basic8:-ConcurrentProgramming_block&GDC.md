@@ -28,4 +28,20 @@ queue|
             - 
 ![screen shot 2016-04-25 at 15 31 41](https://cloud.githubusercontent.com/assets/7741862/14776741/57f43d76-0b03-11e6-9d70-3f4a7fb09953.png)
 
-
+#### block
+- **block단위 스케줄링이 가능해진다.**
+- 함수와 같은 기능을 한다.
+- 스레드를 선택할 수 있다.
+- 큐에 순서대로 들어간다.
+- 문법 : lambda expression
+    - ![screen shot 2016-04-25 at 16 33 14](https://cloud.githubusercontent.com/assets/7741862/14776762/6ee22804-0b03-11e6-8135-9c622cabf6ef.png)
+- Synchronous execution/Async- , callback, lockless execusion 모두 가능
+    - Synchronous execution
+         - ![screen shot 2016-04-25 at 16 38 56](https://cloud.githubusercontent.com/assets/7741862/14776881/52eb51ba-0b04-11e6-96ef-78dd86088b25.png)
+    - Asynchronous execution
+         - ![screen shot 2016-04-25 at 16 39 18](https://cloud.githubusercontent.com/assets/7741862/14776883/551feaea-0b04-11e6-97f3-c4eb32837684.png)
+    - Callback execution
+         - ![screen shot 2016-04-25 at 16 39 12](https://cloud.githubusercontent.com/assets/7741862/14776887/57c158a6-0b04-11e6-87d2-f27f9f4f65d5.png)
+    - Lockless execution
+        - 
+![screen shot 2016-04-25 at 16 39 25](https://cloud.githubusercontent.com/assets/7741862/14776877/50ea8b88-0b04-11e6-875f-60a468bed4cb.png) 
