@@ -18,6 +18,7 @@ Summary of [iOS essential book](http://book.daum.net/detail/book.do?bookid=KOR97
 
 table of contents|
 ----|
+[[chapter3: iOS architecture]]|
 [[chapter10: App architecture - MVC, Subclassing, Delegation, TargetAction]] |
 [[chapter74,75: UIIMagePickerController]]|
 [[chapter51: Core Graphics]]|
