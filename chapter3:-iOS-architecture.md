@@ -57,4 +57,14 @@
             - SQLite Library
             - System Configuration Framework
             - Quick Look Framework
+* iOS Core OS
+    - 하드웨어와 바로 연결되어 있다.
+    - 하위레벨 네트워킹, 외부 액세서리 접근, 메모리 관리, 파일 시스템 관리, 스레드 관리 등 기본적인 운영체제 서비스 접근도 제공한다.
+    - 종류
+        - Accelerate Framework
+        - External Accessory Framework
+        - Security Framework
+        - LibSystem
+        - Core bluetooth
+
 
