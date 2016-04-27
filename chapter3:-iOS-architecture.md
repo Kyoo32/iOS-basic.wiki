@@ -30,3 +30,31 @@
         - Assets library Framework
         - Core Graphics Framework
         - Core Image Framework
+        - Quartz Core Framework
+        - OpenGL Framework
+        - GL kit Framework
+        - Newsstand Kit Framework
+        - iOS audio Framework
+        - AVFoundation Framework
+        - Core Audio Framework
+        - Open Audio Library
+        - Media Player Framework
+        - Core Midi Framework
+* iOS Core Service
+    - 상위계층의 기반이 되는 프레임워크를 제공한다.
+    - 종류
+        - Addressbook Framework
+        - CFNetwork Framework
+        - Core Data Framework
+        - Core Foundation Framework
+        - Core Media Framework
+        - Core Telephony Framework
+        - Event kit Framework
+        - Foundation Framework
+            - Core Location Framework
+            - Mobile Core Service Framework
+            - Store Kit Framework
+            - SQLite Library
+            - System Configuration Framework
+            - Quick Look Framework
+
