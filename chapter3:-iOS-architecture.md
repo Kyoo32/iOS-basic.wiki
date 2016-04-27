@@ -1,5 +1,6 @@
 #### 아이폰 운영체제, iOS Architecture layer
 ![snapz-pro-xscreensnapz001](https://cloud.githubusercontent.com/assets/7741862/14849393/b27ceb52-0cad-11e6-8430-0f1c39496282.jpg)[출처](http://www.coderiddles.com/wp-content/uploads/2012/10/Snapz-Pro-XScreenSnapz001.jpg)
+![ios-layers](https://cloud.githubusercontent.com/assets/7741862/14849956/f053649e-0cb0-11e6-8cb0-a6e08bf8d78d.gif)[출처](http://www.thruzero.com/images/jcat3/resources/ios/ios-layers.gif)
 - 위층일수록 high-level, 아랫층일수록 low-level이다.
 - 일반적으로 상위계층 프레임 워크를 사용하는 걸 권장한다.
     - 추상화되어, 하드웨어 상황을 고려하지 않아도 된다.
