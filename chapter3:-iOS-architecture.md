@@ -29,3 +29,4 @@
         - Image I/O Framework
         - Assets library Framework
         - Core Graphics Framework
+        - Core Image Framework
