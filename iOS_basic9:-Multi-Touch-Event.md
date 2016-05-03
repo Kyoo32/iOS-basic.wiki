@@ -6,7 +6,7 @@
 Responder chain|
 UITouch|
 Gesture Recognizer|
-Motion Event |
+Motion Event|
 
 #### Responder chain
 iOS의 UIResponder클래스는 이벤트를 처리하기 위해 만들어졌다. 하위클래스로 UIView가 있다. UIView는 responder덕분에 이벤트처리를 하고 있는 것이다! ([참고 애플 문서] (https://developer.apple.com/library/ios/documentation/UIKit/Reference/UIResponder_Class/index.html)) 이벤트는 크게 모션 이벤트와 터치 이벤트가 있다.
@@ -41,4 +41,13 @@ UIResponder는 이벤트 포워딩을 한다. 이 과정에서 보이는 형태�
 - target-action패턴을 사용한다.
     - ![screen shot 2016-05-03 at 22 30 31](https://cloud.githubusercontent.com/assets/7741862/14984635/abbd79c8-117e-11e6-9d6c-6986a209adcd.png)
 
+### 좋은 소스 코드
+- 이벤트 취소 메소드는 반드시 구현
+- 이벤트를 뷰, 뷰컨트롤러, 리스폰더에서 처리할 경우 슈퍼클래스의 메소드를 부르지 않는다. 또한 모든 이벤트 메소드를 구현한다.
+- 반면 UIKit의 클래스에서 이벤트를 처리할 경우, 모든 이벤트메소드를 구현할 필요는 없지만, 슈퍼클래스 메소드를 반드시 불러야 한다.
+- 터치이벤트 처리에서 올림/내림/반올림을 사용하지 않는다. 기기에 따라 정확성이 떨어진다.
+
+
+#### Motion Event
+모션 이벤트는 기기의 삼차원 정보를 감지하는 이벤트이다. 기기 흔들기 같은 모션이 있다.
 
