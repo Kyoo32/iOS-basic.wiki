@@ -13,6 +13,7 @@ table of contents|
 [[iOS_basic6: App life Cycle, data-saving]]|
 [[iOS_basic7: NetworkingProgramming]]|
 [[iOS_basic8: ConcurrentProgramming_block&GDC]]|
+[[iOS_basic9: Multi-Touch Event]]|
 
 Summary of [iOS essential book](http://book.daum.net/detail/book.do?bookid=KOR9788994506920)
 
