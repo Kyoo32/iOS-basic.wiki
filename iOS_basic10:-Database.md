@@ -30,7 +30,8 @@ SQLite|
 - 코어 데이터의 객체들은 NSManagedObject를 상속한다.
     - NSManagedObject는 주로 app delegate가 관리한다
     - 객체의 일대일, 일대다, 다대다 관계 모두 지원한다.
-- 데이터는 storage에 저장되지만, 비동기일 수 있다.
+- 코어데이터는 메모리사용을 원활하게 사용하는 것이 맞다. 코어데이터는 데이터베이스 용도가 아니다.
+    - 데이터는 storage에 저장할 수 있지만, 비동기일 수 있다.
 - 코어데이터 아키텍쳐
     - ![screen shot 2016-05-11 at 19 19 22](https://cloud.githubusercontent.com/assets/7741862/15178460/aea57220-17b0-11e6-87a9-5ab83a47839c.png)
     - ![screen shot 2016-05-11 at 19 19 30](https://cloud.githubusercontent.com/assets/7741862/15178461/b095b1d0-17b0-11e6-8400-62cf40c1d541.png)
