@@ -37,6 +37,25 @@ SQLite|
     - ![screen shot 2016-05-11 at 19 19 30](https://cloud.githubusercontent.com/assets/7741862/15178461/b095b1d0-17b0-11e6-8400-62cf40c1d541.png)
 
 
+#### SQLite [지난 정리](./chapter39,40: SQLite)
+* 장점 및 특징
+    - 가볍고 단순하다.
+    - 가장 많이 쓰인다: Mac OSX, Firefox, Symbian OS, Adobe OSP, Android, iOS Apps
+    - ACID보장 관계형 디비
+    - 환경설정 없다 
+    - 32 tera bytes까지 지원
+    - open source라 집단지성을 공짜로 사용할 수 있다.
+* 단점
+    - High Concurrency로 읽고 쓸 때 전체 파일에 lock이 걸린다
+    - dataset은 2tb를 초과할 수 없다
+    - 환경설정이 없으므로 보안에 취약할 수 있다, 접근 가능 제어 불가
+* 자주 쓰는 함수
+    - ![screen shot 2016-05-11 at 19 52 55](https://cloud.githubusercontent.com/assets/7741862/15178693/13ab7c2c-17b2-11e6-8493-7b19b69e785f.png)
+    - ![screen shot 2016-05-11 at 19 53 06](https://cloud.githubusercontent.com/assets/7741862/15178695/157428a6-17b2-11e6-99b3-58e1939864d8.png)
+    - ![screen shot 2016-05-11 at 19 53 14](https://cloud.githubusercontent.com/assets/7741862/15178696/17a64488-17b2-11e6-977b-99381e18f0b6.png)
+
+
+
 
 
 
