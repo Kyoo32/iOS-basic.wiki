@@ -5,7 +5,7 @@ in mind :)
 
 table of contents|
 ----|
-[[iOS_basic1: Introduction to Xcode and ObjectC]] |
+[[iOS_basic1: Introduction to Xcode and Objective-C]] |
 [[iOS_basic2: MVC pattern and viewController]] |
 [[iOS_basic3: view with graphics]]|
 [[iOS_basic4: object and Memory management]]|
